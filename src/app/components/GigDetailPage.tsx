@@ -440,6 +440,7 @@ function PricingSidebar() {
           </div>
         </div>
       </div>
+      <Footer />
     </div>
   );
 }
